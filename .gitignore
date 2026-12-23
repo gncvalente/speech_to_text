@@ -1,0 +1,14 @@
+.gstack
+
+.bmad-loop/runs/
+.bmad-loop/cache/
+
+# Build output
+.build/
+dist/
+
+# SwiftPM and Make state
+.make/
+.swiftpm/
+
+.DS_Store

@@ -1,0 +1,6 @@
+{
+  "error": {
+    "message": "Internal server error occurred while processing the transcription.",
+    "type": "server_error"
+  }
+}

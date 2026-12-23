@@ -1,0 +1,7 @@
+{
+  "error": {
+    "message": "Audio file format is not supported or container is corrupted.",
+    "type": "invalid_request_error",
+    "code": "unprocessable_audio"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "error": {
+    "message": "Project or key does not have permission to access Whisper API.",
+    "type": "invalid_request_error",
+    "code": "forbidden"
+  }
+}
